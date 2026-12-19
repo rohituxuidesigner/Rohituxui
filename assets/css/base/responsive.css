@@ -1289,11 +1289,11 @@
         left: 1%;
     }
 
-    .banner-one__content-title h2 {
+    .banner-one__content-title :is(h1, h2) {
         font-size: 60px;
     }
 
-    .banner-one__content-title h2 span {
+    .banner-one__content-title :is(h1, h2) span {
         font-size: 70px;
     }
 
@@ -1439,12 +1439,12 @@
         z-index: 5;
     }
 
-    .banner-one__content-title h2 {
+    .banner-one__content-title :is(h1, h2) {
         font-size: 30px;
         line-height: 1.5em;
     }
 
-    .banner-one__content-title h2 span {
+    .banner-one__content-title :is(h1, h2) span {
         font-size: 40px;
     }
 

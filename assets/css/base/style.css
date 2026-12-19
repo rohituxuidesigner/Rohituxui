@@ -2232,7 +2232,7 @@ xs sidebar
   padding-top: 27px;
 }
 
-.banner-one__content-title h2 {
+.banner-one__content-title :is(h1, h2) {
   color: var(--mystory-white);
   font-size: 68px;
   line-height: 1.2em;
@@ -2242,7 +2242,7 @@ xs sidebar
   letter-spacing: -.02em;
 }
 
-.banner-one__content-title h2 span {
+.banner-one__content-title :is(h1, h2) span {
   font-size: 80px;
   -webkit-text-stroke: 0.5px var(--mystory-white);
   color: var(--mystory-base);
@@ -7648,11 +7648,11 @@ About One
     background-color: #0d0d0d !important;
 }
 
-.banner-one .banner-one__content-title h2 {
+.banner-one .banner-one__content-title :is(h1, h2) {
     color: #FFFFFF !important;
 }
 
-.banner-one .banner-one__content-title h2 span {
+.banner-one .banner-one__content-title :is(h1, h2) span {
     color: var(--mystory-base, #e40a2d) !important;
 }
 
@@ -7895,7 +7895,7 @@ span.badge.border {
   [style*="#1e293b" i], [style*="#1E3A5F" i], [style*="#152842" i],
   [style*="#1E1E1E" i], [style*="#27272a" i], [style*="#111827" i], [style*="#1f2937" i],
   [style*="linear-gradient" i]
-) :is(h1, h2, h3, h4, h5, h6, .section-title__title, .cs-section-title, .breadcrumb-one__title h2, .banner-one__content-title h2, .blueprint-title, .cs-ui-board-title, strong:not([style*="color:"])) {
+) :is(h1, h2, h3, h4, h5, h6, .section-title__title, .cs-section-title, .breadcrumb-one__title h2, .banner-one__content-title :is(h1, h2), .blueprint-title, .cs-ui-board-title, strong:not([style*="color:"])) {
     color: #FFFFFF !important;
 }
 
@@ -7943,7 +7943,7 @@ span.badge.border {
   [style*="#1e293b" i], [style*="#1E3A5F" i], [style*="#152842" i],
   [style*="#1E1E1E" i], [style*="#27272a" i], [style*="#111827" i], [style*="#1f2937" i],
   [style*="linear-gradient" i]
-) :is(h1, h2, h3, h4, h5, h6, .section-title__title, .cs-section-title, .breadcrumb-one__title h2, .banner-one__content-title h2, .blueprint-title, .cs-ui-board-title) a {
+) :is(h1, h2, h3, h4, h5, h6, .section-title__title, .cs-section-title, .breadcrumb-one__title h2, .banner-one__content-title :is(h1, h2), .blueprint-title, .cs-ui-board-title) a {
     color: #FFFFFF !important;
 }
 
@@ -7991,7 +7991,7 @@ span.badge.border {
   [style*="#1e293b" i], [style*="#1E3A5F" i], [style*="#152842" i],
   [style*="#1E1E1E" i], [style*="#27272a" i], [style*="#111827" i], [style*="#1f2937" i],
   [style*="linear-gradient" i]
-) :is(h1, h2, h3, h4, h5, h6, .section-title__title, .cs-section-title, .breadcrumb-one__title h2, .banner-one__content-title h2) span:not([style*="color:"]):not([class*="text-"]) {
+) :is(h1, h2, h3, h4, h5, h6, .section-title__title, .cs-section-title, .breadcrumb-one__title h2, .banner-one__content-title :is(h1, h2)) span:not([style*="color:"]):not([class*="text-"]) {
     color: #FFFFFF !important;
 }
 
