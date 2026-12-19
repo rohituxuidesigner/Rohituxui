@@ -1263,3 +1263,6 @@
     color: #0D0D0D !important;
   }
 }
+
+
+.card-index-9 { --card-index: 9; }
