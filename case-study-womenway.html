@@ -33,7 +33,9 @@
     <link href="assets/css/base/style.css?v=9" rel="stylesheet" />
     <link href="assets/css/base/responsive.css?v=8" rel="stylesheet" />
     <link href="assets/css/base/case-study.css?v=9" rel="stylesheet" />
-    <link href="assets/css/pages/case-study-womenway.css?v=8" rel="stylesheet" />
+    <link href="assets/css/pages/case-study-womenway.css?v=11" rel="stylesheet" />
+    <script defer src="assets/js/pages/preloader.js?v=10"></script>
+    <noscript><style>:root { --portfolio-hero-background: url('/assets/images/backgrounds/banner-shape-optimized.gif'); --portfolio-footer-background: url('/assets/images/backgrounds/footer-shape-optimized.webp'); }</style></noscript>
 </head>
 
 <body class="case-study-page">
@@ -220,9 +222,9 @@
                         <div class="cs-mockup-browser__body p-0 cs-ww-style-3">
                             <a href="assets/images/case-studies/womenway/latest/cover.webp" class="img-popup d-block"
                                 data-group="hero-img" title="WomenWay App Cover &mdash; 48h Design Challenge">
-                                <img src="assets/images/case-studies/womenway/latest/cover.webp"
+                                <img fetchpriority="high" src="assets/images/case-studies/womenway/latest/cover.webp"
                                     alt="WomenWay App Cover &mdash; 48h Design Challenge"
-                                    class="img-fluid w-100 cs-ww-style-4" loading="lazy" decoding="async" />
+                                    class="img-fluid w-100 cs-ww-style-4" decoding="async" />
                             </a>
                         </div>
                     </div>
@@ -1052,7 +1054,7 @@
                     <!-- Bharat Gas -->
                     <div class="col-lg-4 col-md-6">
                         <div class="cs-featured-card">
-                            <img src="assets/images/case-studies/bharat-gas/bharat-gas-multi-device-mockup.png"
+                            <img src="assets/images/case-studies/bharat-gas/bharat-gas-multi-device-mockup.webp"
                                 alt="Bharat Gas Redesign" class="cs-featured-card-img cs-ww-img-cover-2" loading="lazy" decoding="async" />
                             <div class="cs-featured-card-body">
                                 <div class="cs-featured-card-tag">Website Redesign &middot; UX/UI</div>

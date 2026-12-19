@@ -33,7 +33,9 @@
     <link href="assets/css/base/style.css?v=9" rel="stylesheet" />
     <link href="assets/css/base/responsive.css?v=8" rel="stylesheet" />
     <link href="assets/css/base/case-study.css?v=9" rel="stylesheet" />
-    <link href="assets/css/pages/case-study-pawkart.css?v=8" rel="stylesheet" />
+    <link href="assets/css/pages/case-study-pawkart.css?v=11" rel="stylesheet" />
+    <script defer src="assets/js/pages/preloader.js?v=10"></script>
+    <noscript><style>:root { --portfolio-hero-background: url('/assets/images/backgrounds/banner-shape-optimized.gif'); --portfolio-footer-background: url('/assets/images/backgrounds/footer-shape-optimized.webp'); }</style></noscript>
 </head>
 
 <body class="case-study-page">
@@ -197,9 +199,9 @@
                     <div class="cs-hero-cover-wrap cs-pk-bg-zinc cs-dark-card">
                         <a href="assets/images/case-studies/pawkart/pawkart-hero-cover.jpg" class="img-popup d-block"
                             data-group="hero-cover" title="PawKart UX/UI Case Study Hero Cover">
-                            <img src="assets/images/case-studies/pawkart/pawkart-hero-cover.jpg"
+                            <img fetchpriority="high" src="assets/images/case-studies/pawkart/pawkart-hero-cover.jpg"
                                 alt="PawKart UX/UI Case Study Hero Cover Showcase"
-                                class="img-fluid w-100 cs-pk-img-cover" loading="lazy" decoding="async" />
+                                class="img-fluid w-100 cs-pk-img-cover" decoding="async" />
                         </a>
                     </div>
                 </div>
@@ -2824,7 +2826,7 @@
                     <!-- Bharat Gas -->
                     <div class="col-lg-4 col-md-6">
                         <div class="cs-featured-card">
-                            <img src="assets/images/case-studies/bharat-gas/bharat-gas-multi-device-mockup.png"
+                            <img src="assets/images/case-studies/bharat-gas/bharat-gas-multi-device-mockup.webp"
                                 alt="Bharat Gas Redesign" class="cs-featured-card-img cs-pk-img-cover-3" loading="lazy" decoding="async" />
                             <div class="cs-featured-card-body">
                                 <div class="cs-featured-card-tag">Website Redesign &middot; UX/UI</div>

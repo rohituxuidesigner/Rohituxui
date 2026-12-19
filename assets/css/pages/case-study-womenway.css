@@ -943,5 +943,5 @@
 }
 
 .case-study-page .site-footer__shape-3 {
-    background-image: url(../../images/backgrounds/footer-shape.gif);
+    background-image: var(--portfolio-footer-background, none);
 }
