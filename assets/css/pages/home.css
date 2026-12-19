@@ -643,7 +643,7 @@
 }
 
 .banner-one__shape-1 {
-    background-image: url(../../images/backgrounds/banner-shape.gif);
+    background-image: var(--portfolio-hero-background, none);
 }
 
 .card-index-1 {
@@ -699,7 +699,7 @@
 }
 
 .site-footer__shape-3 {
-    background-image: url(../../images/backgrounds/footer-shape.gif);
+    background-image: var(--portfolio-footer-background, none);
 }
 
 /* ========================================================
@@ -1263,3 +1263,6 @@
     color: #0D0D0D !important;
   }
 }
+
+
+.card-index-9 { --card-index: 9; }
