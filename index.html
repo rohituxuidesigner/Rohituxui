@@ -1,89 +1,1101 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rohit Singh | UI/UX &amp; Product Designer</title>
-<meta name="description" content="Rohit Singh, Junior UI/UX Designer. Explore mobile apps, SaaS dashboards and responsive websites, with practical UX case studies.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Rohit Singh — UI/UX Designer">
-<meta property="og:description" content="Designing clear digital experiences across mobile apps, SaaS and websites.">
-<meta property="og:image" content="https://rohituxui.vercel.app/assets/images/case-studies/womenway/latest/cover.webp">
-<meta property="og:url" content="https://rohituxui.vercel.app/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/images/favicons/favicon.ico">
-<link rel="preload" href="assets/images/about/rohit-singh-hero.jpg" as="image">
-<style>
-:root{--ink:#161619;--muted:#616169;--red:#de0830;--paper:#faf9f7;--line:#e4e2de;--white:#fff;--max:1240px;--radius:20px;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}img{display:block;width:100%;height:auto}h1,h2,h3,p{margin:0}p{line-height:1.65}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f97188;outline-offset:4px}::selection{background:var(--red);color:#fff}.wrap{max-width:var(--max);margin:auto;padding-inline:40px}.skip{position:absolute;left:20px;top:-80px;padding:12px;background:white;z-index:99}.skip:focus{top:12px}
-.header{position:sticky;top:0;background:rgba(250,249,247,.96);border-bottom:1px solid var(--line);z-index:20;backdrop-filter:blur(12px)}.header-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:32px}.brand{display:inline-flex;align-items:center;gap:8px;font-size:21px;font-weight:800;letter-spacing:-.9px;white-space:nowrap}.brand img{width:36px;height:36px;object-fit:contain}.nav{display:flex;align-items:center;gap:30px;font-size:14px;font-weight:600;color:#4e4d53}.nav a:hover,.nav a[aria-current]{color:var(--red)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:15px;border:1px solid transparent;border-radius:8px;padding:14px 20px;font-weight:700;font-size:14px;line-height:1.35;transition:background .2s,transform .2s,color .2s;white-space:nowrap}.btn:hover{transform:translateY(-2px)}.btn.primary{background:var(--red);color:white}.btn.primary:hover{background:#b90728}.btn.secondary{border-color:#d9d6d3;background:transparent;color:var(--ink)}.btn.secondary:hover{background:white}.arrow{font-size:20px;line-height:1;font-weight:400}.menu-toggle{display:none;border:1px solid var(--line);padding:9px 13px;background:white;border-radius:8px;color:var(--ink)}
-.hero{padding-block:48px 40px}.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:54px;align-items:center}.eyebrow{font-size:12px;line-height:1.5;letter-spacing:1.6px;text-transform:uppercase;font-weight:750;color:var(--red);display:flex;align-items:center;gap:9px}.eyebrow:before{content:"";width:22px;height:2px;background:currentColor;flex:none}.hero h1{font-size:clamp(46px,5.4vw,76px);letter-spacing:-.055em;line-height:1.02;font-weight:760;margin:19px 0 21px}.hero h1 span{color:var(--red)}.hero-copy{font-size:17px;max-width:540px;color:var(--muted)}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.hero-note{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:26px;font-size:13px;font-weight:600;color:#5a5961;align-items:center}.hero-note a{text-decoration:underline;text-underline-offset:4px}.hero-note .dot{width:8px;height:8px;border-radius:50%;background:#25774c;display:inline-block;margin-right:6px}.portrait{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;min-height:420px;isolation:isolate;background:#242426;aspect-ratio:1/1.04}.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:grayscale(1);}.portrait:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.7));z-index:1}.portrait figcaption{position:absolute;bottom:23px;left:25px;right:25px;color:#fff;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:10px}.portrait strong{font-size:24px;letter-spacing:-.7px}.portrait small{display:block;font-size:12px;color:#eee;margin-top:6px;line-height:1.4}.portrait-mark{display:block;width:32px;height:3px;background:#ff3153;margin-bottom:10px}.proof{display:grid;grid-template-columns:1fr 1fr 1.7fr;border-block:1px solid var(--line);margin-top:40px}.proof>div{padding:17px 20px;border-right:1px solid var(--line);display:flex;align-items:center;gap:13px}.proof>div:first-child{padding-left:0}.proof>div:last-child{border-right:0}.proof strong{font-size:32px;letter-spacing:-1.5px;line-height:1.2}.proof span{font-size:13px;line-height:1.4;color:var(--muted)}
-.section{padding-block:72px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:28px}.section-head h2,.about h2,.contact h2{font-size:clamp(34px,4vw,54px);letter-spacing:-.045em;line-height:1.1;margin-top:10px}.section-head p{max-width:370px;color:var(--muted);font-size:15px}.work{padding-top:30px}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}.project{display:flex;flex-direction:column;min-width:0;background:white;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}.project:hover{transform:translateY(-4px);border-color:#c7bdbe;box-shadow:0 16px 32px #2620260a}.project-image{overflow:hidden;aspect-ratio:1.65;background:#edebeb;display:block}.project-image img{width:100%;height:100%;object-fit:contain;transition:transform .4s}.project:hover img{transform:scale(1.025)}.project-content{padding:22px 23px 24px;flex:1;display:flex;flex-direction:column;gap:10px}.project-meta{font-size:11px;letter-spacing:.7px;text-transform:uppercase;font-weight:700;color:var(--red)}.project h3{font-size:26px;line-height:1.2;letter-spacing:-.9px}.project p{color:var(--muted);font-size:14px;flex:1}.project-link{display:flex;align-items:center;justify-content:space-between;margin-top:8px;font-weight:700;font-size:14px;border-top:1px solid var(--line);padding-top:16px}.project-link .arrow{color:var(--red)}
-.about{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}.about p{color:var(--muted);font-size:16px;margin-bottom:16px}.about .btn{margin-top:8px}.about-detail{display:grid;gap:0;border-top:1px solid var(--line);margin-top:28px}.about-detail div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.about-detail dt{color:var(--muted)}.about-detail dd{margin:0;font-weight:600}
-.skills-section{border-top:1px solid var(--line)}.skills-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.skill{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.skill h3{font-size:20px;letter-spacing:-.5px;margin-bottom:12px}.skill ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.8}.skill li::marker{color:var(--red)}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:24px}.timeline>div{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.timeline h3{font-size:21px;margin-bottom:16px}.timeline article{border-left:2px solid #e8e3e3;padding:0 0 24px 18px;position:relative}.timeline article:before{content:"";position:absolute;left:-5px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--red)}.timeline article:last-child{padding-bottom:0}.timeline h4{margin:0 0 5px;font-size:16px;line-height:1.4}.timeline time{font-size:13px;color:var(--red);font-weight:600}.timeline p{color:var(--muted);font-size:14px;margin-top:7px}
-.contact-shell{background:#17171b;color:white;border-radius:var(--radius);padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:56px}.contact .eyebrow{color:#ff8798}.contact h2{font-size:clamp(34px,4vw,54px);margin-bottom:16px}.contact p{color:#c0bfc5;font-size:15px}.contact-links{display:grid;gap:15px;margin-top:27px;font-size:14px;overflow-wrap:anywhere}.contact-links a:hover{text-decoration:underline}.socials{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px;font-size:13px;color:#dedce1}.socials a{text-decoration:underline;text-underline-offset:4px}.form{display:grid;gap:14px}.form label{display:grid;gap:6px;font-size:13px;color:#dedce1;font-weight:600}.form input,.form textarea,.form select{width:100%;min-width:0;background:#242428;border:1px solid #49484d;color:white;padding:12px;border-radius:7px}.form textarea{resize:vertical;min-height:105px}.form input::placeholder,.form textarea::placeholder{color:#a9a7b0}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form button{justify-self:start}.footer{padding-block:28px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}.footer a:hover{color:var(--red)}
-@media(max-width:900px){.wrap{padding-inline:26px}.hero-grid{gap:28px}.hero h1{font-size:clamp(42px,6.3vw,65px)}.portrait{min-height:350px}.nav{gap:16px}.header-inner{gap:20px}.about{gap:32px}.contact-shell{gap:30px;padding:30px}}
-@media(max-width:720px){html{scroll-padding-top:75px}.wrap{padding-inline:20px}.header-inner{min-height:64px;gap:10px}.header .contact-nav{display:none}.menu-toggle{display:block}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);padding:16px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:12px 0}.hero{padding-block:34px 22px}.hero-grid{grid-template-columns:1fr;gap:26px}.hero h1{font-size:clamp(40px,10vw,60px);margin:14px 0 16px}.hero-copy{font-size:16px}.hero-note{margin-top:20px}.portrait{min-height:0;aspect-ratio:1.25;max-height:410px}.portrait img{object-position:center 38%}.portrait figcaption{bottom:19px;left:19px}.proof{margin-top:26px;grid-template-columns:1fr 1fr}.proof>div{padding:13px 10px}.proof>div:nth-child(2){border-right:0}.proof>div:last-child{grid-column:1/-1;border-top:1px solid var(--line);padding-left:0}.section{padding-block:46px}.work{padding-top:16px}.section-head{display:block;margin-bottom:21px}.section-head p{margin-top:12px}.project-grid,.about,.skills-grid,.timeline,.contact-shell{grid-template-columns:1fr}.project-grid{gap:17px}.project-content{padding:18px}.project h3{font-size:24px}.about{gap:24px}.contact-shell{padding:25px 20px;gap:32px}.footer .wrap{align-items:start;flex-direction:column}.form-row{grid-template-columns:1fr}}
-@media(max-width:360px){.wrap{padding-inline:14px}.hero-actions .btn{padding:12px 13px;font-size:13px}.proof strong{font-size:28px}.contact-shell{padding:22px 15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
-</style>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Rohit Singh | UX/UI Designer Portfolio</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rohit Singh | UX/UI Designer Portfolio" />
+    <meta property="og:description" content="Rohit Singh is a UX/UI Designer at DigitalYuga designing SaaS products, websites, dashboards and mobile app experiences with Figma." />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- favicons Icons -->
+    <link href="assets/images/favicons/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+    <link href="assets/images/favicons/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" />
+    <link href="assets/images/favicons/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+    <link href="assets/images/favicons/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png" />
+    <link href="assets/images/favicons/site.webmanifest" rel="manifest" />
+    <meta
+        content="Rohit Singh is a UX/UI Designer at DigitalYuga designing SaaS products, websites, dashboards and mobile app experiences with Figma."
+        name="description" />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@300;400;500;600;700&family=Oswald:wght@200..700&family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="preload" as="image" href="assets/images/about/rohit-singh-hero.jpg" />
+    <link href="assets/css/vendor/bootstrap.min.css?v=8" rel="stylesheet" />
+    <link href="assets/css/vendor/animate.min.css?v=8" rel="stylesheet" />
+    <link href="assets/css/vendor/custom-animate.css?v=8" rel="stylesheet" />
+    <link href="assets/css/vendor/font-awesome-all.css?v=8" rel="stylesheet" />
+    <link href="assets/css/vendor/odometer.min.css?v=8" rel="stylesheet">
+    <link href="assets/css/vendor/flaticon.css?v=8" rel="stylesheet" />
+    <link href="assets/css/vendor/nice-select.css?v=8" rel="stylesheet" />
+    <!-- template styles -->
+    <link href="assets/css/base/style.css?v=9" rel="stylesheet" />
+    <link href="assets/css/base/responsive.css?v=8" rel="stylesheet" />
+    <link href="assets/css/base/light.css?v=9" rel="stylesheet" />
+    <link href="assets/css/pages/home.css?v=11" rel="stylesheet" />
+    <!-- Fail-safe preloader dismissal -->
+    <script defer src="assets/js/pages/preloader.js?v=10"></script>
+    <noscript><style>:root { --portfolio-hero-background: url('/assets/images/backgrounds/banner-shape-optimized.gif'); --portfolio-footer-background: url('/assets/images/backgrounds/footer-shape-optimized.webp'); }</style></noscript>
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#home" aria-label="Rohit Singh home"><img src="assets/images/logos/rohit-logo.png" width="36" height="36" alt="">Rohit<span style="color:var(--red)">.</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button>
-    <nav class="nav" id="navigation" aria-label="Main navigation"><a href="#portfolio">Work</a><a href="#about">About Me</a><a href="#skills">Skills</a><a href="#education">Experience</a><a href="#contact">Contact</a></nav>
-    <a class="btn primary contact-nav" href="#contact">Let's connect <span class="arrow" aria-hidden="true">↗</span></a>
-  </div>
-</header>
-<main id="main">
-  <section class="hero wrap" id="home">
-    <div class="hero-grid">
-      <div>
-        <p class="eyebrow">Rohit Singh · Junior UI/UX Designer</p>
-        <h1>I design digital products that <span>make sense.</span></h1>
-        <p class="hero-copy">I turn complex requirements into clear, usable experiences across mobile apps, SaaS dashboards and responsive websites.</p>
-        <div class="hero-actions"><a class="btn primary" href="#portfolio">Explore my work <span class="arrow" aria-hidden="true">↓</span></a><a class="btn secondary" href="assets/rohit-singh-resume.pdf">View resume <span class="arrow" aria-hidden="true">↗</span></a></div>
-        <div class="hero-note"><span><span class="dot" aria-hidden="true"></span>Open to design opportunities</span><span>Indore / India remote</span><a href="https://www.linkedin.com/in/rohitsinghuxui/">LinkedIn ↗</a></div>
-      </div>
-      <figure class="portrait"><img src="assets/images/about/rohit-singh-hero.jpg" width="1024" height="1024" fetchpriority="high" decoding="async" alt="Rohit Singh, UI/UX designer"><figcaption><div><span class="portrait-mark"></span><strong>Rohit Singh</strong><small>UI/UX &amp; Product Design</small></div></figcaption></figure>
+    <!--Start Preloader-->
+    <div class="loader js-preloader">
+        <div></div>
+        <div></div>
+        <div></div>
     </div>
-    <div class="proof"><div><strong>8</strong><span>Months of<br>experience</span></div><div><strong>6</strong><span>Completed<br>projects</span></div><div><span><strong style="font-size:17px;letter-spacing:-.4px;color:var(--ink)">From idea to interface</strong><br>Research · Flows · UI · Prototypes</span></div></div>
-  </section>
-  <section class="work section wrap" id="portfolio" aria-labelledby="work-heading">
-    <div class="section-head"><div><p class="eyebrow">Portfolio</p><h2 id="work-heading">Selected work.</h2></div><p>Six projects across mobile, web and SaaS. Explore the problems, design decisions and final interfaces.</p></div>
-    <div class="project-grid">
-      <article class="project"><a class="project-image" href="case-study-womenway.html" aria-label="View WomenWay case study"><img src="assets/images/case-studies/womenway/latest/cover.webp" alt="WomenWay mobility app screens" loading="lazy" decoding="async"></a><div class="project-content"><span class="project-meta">Mobile app · Mobility &amp; safety</span><h3><a href="case-study-womenway.html">WomenWay</a></h3><p>A ride-sharing experience focused on safety, trip tracking and clear rider and driver journeys.</p><a class="project-link" href="case-study-womenway.html">View case study <span class="arrow" aria-hidden="true">↗</span></a></div></article>
-      <article class="project"><a class="project-image" href="case-study-edutrack.html" aria-label="View EduTrack case study"><img src="assets/images/case-studies/edutrack/latest/cover.webp" alt="EduTrack learning app and dashboard designs" loading="lazy" decoding="async"></a><div class="project-content"><span class="project-meta">Mobile &amp; desktop · Education</span><h3><a href="case-study-edutrack.html">EduTrack</a></h3><p>A learning experience that brings classes, tasks, progress and academic information into one place.</p><a class="project-link" href="case-study-edutrack.html">View case study <span class="arrow" aria-hidden="true">↗</span></a></div></article>
-      <article class="project"><a class="project-image" href="case-study-easy-whatsup.html" aria-label="View EasyWhatsUp case study"><img src="assets/images/case-studies/easy-whatsup/easy-whatsup-cover.jpg" alt="EasyWhatsUp SaaS communication platform" loading="lazy" decoding="async"></a><div class="project-content"><span class="project-meta">SaaS · Business communication</span><h3><a href="case-study-easy-whatsup.html">EasyWhatsUp</a></h3><p>Interfaces for WhatsApp communication, lead management, a shared inbox and chatbot workflows.</p><a class="project-link" href="case-study-easy-whatsup.html">View case study <span class="arrow" aria-hidden="true">↗</span></a></div></article>
-      <article class="project"><a class="project-image" href="case-study-bharat-gas.html" aria-label="View Bharat Gas case study"><img src="assets/images/case-studies/bharat-gas/bharat-gas-multi-device-mockup.webp" alt="Bharat Gas responsive desktop and mobile redesign" loading="lazy" decoding="async"></a><div class="project-content"><span class="project-meta">Responsive website · Utility service</span><h3><a href="case-study-bharat-gas.html">Bharat Gas</a></h3><p>A website redesign focused on easier navigation and a simpler cylinder refill booking experience.</p><a class="project-link" href="case-study-bharat-gas.html">View case study <span class="arrow" aria-hidden="true">↗</span></a></div></article>
-      <article class="project"><a class="project-image" href="case-study-pawkart.html" aria-label="View PawKart case study"><img src="assets/images/case-studies/pawkart/pawkart-hero-cover.jpg" alt="PawKart pet shopping mobile app design" loading="lazy" decoding="async"></a><div class="project-content"><span class="project-meta">Mobile app · E-commerce</span><h3><a href="case-study-pawkart.html">PawKart</a></h3><p>A pet shopping experience for product discovery, checkout and pet profile management.</p><a class="project-link" href="case-study-pawkart.html">View case study <span class="arrow" aria-hidden="true">↗</span></a></div></article>
-      <article class="project"><a class="project-image" href="case-study-digitalyuga-website.html" aria-label="View DigitalYuga case study"><img src="assets/images/case-studies/digitalyuga/digitalyuga-hero-cover.jpg" alt="DigitalYuga company website redesign" loading="lazy" decoding="async"></a><div class="project-content"><span class="project-meta">Responsive website · Company site</span><h3><a href="case-study-digitalyuga-website.html">DigitalYuga Website</a></h3><p>A company website redesign with improved information hierarchy, navigation and responsive interfaces.</p><a class="project-link" href="case-study-digitalyuga-website.html">View case study <span class="arrow" aria-hidden="true">↗</span></a></div></article>
+    <!--End Preloader--> <!-- Start sidebar widget content -->
+    <div class="xs-sidebar-group info-group info-sidebar">
+        <div class="xs-overlay xs-bg-black"></div>
+        <div class="xs-sidebar-widget">
+            <div class="sidebar-widget-container">
+                <div class="widget-heading">
+                    <a class="close-side-widget" href="#">X</a>
+                </div>
+                <div class="sidebar-textwidget">
+                    <div class="sidebar-info-contents">
+                        <div class="content-inner">
+                            <div class="logo">
+                                <a href="index.html" class="main-logo-brand">
+                                    <img alt="Rohit Logo" class="main-logo-img"
+                                        src="assets/images/logos/rohit-logo.png" decoding="async" />
+                                    <span class="main-logo-text home-text-white">Rohit</span>
+                                </a>
+                            </div>
+                            <div class="content-box">
+                                <h4>About Us</h4>
+                                <div class="inner-text">
+                                    <p>UX/UI Designer focused on practical, user-centered digital experiences, product
+                                        interfaces and visual design.</p>
+                                </div>
+                            </div>
+                            <div class="form-inner">
+                                <h4>Let's work together</h4>
+                                <form action="https://formsubmit.co/rohituxuidesigner@gmail.com"
+                                    class="contact-form-validated" method="POST">
+                                    <input type="hidden" name="_subject"
+                                        value="New Inquiry from Sidebar Drawer â€” Rohit Singh Portfolio" />
+                                    <input type="hidden" name="_template" value="table" />
+                                    <input type="hidden" name="_captcha" value="false" />
+                                    <div class="form-group">
+                                        <input name="name" placeholder="Name" required="" type="text" />
+                                    </div>
+                                    <div class="form-group">
+                                        <input name="email" placeholder="Email" required="" type="email" />
+                                    </div>
+                                    <div class="form-group">
+                                        <textarea name="message" placeholder="Message..." required=""></textarea>
+                                    </div>
+                                    <div class="form-group message-btn">
+                                        <button class="thm-btn" data-loading-text="Please wait..."
+                                            data-text="Submit Now" type="submit">
+                                            <span>Submit Now</span>
+                                            <i class="fas fa-arrow-right"></i>
+                                        </button>
+                                    </div>
+                                    <div class="result"></div>
+                                </form>
+                            </div>
+                            <div class="sidebar-contact-info">
+                                <h4>Let's connect</h4>
+                                <ul class="list-unstyled">
+                                    <li>
+                                        <span class="icon-location"></span> Bhopal, Madhya Pradesh, India
+                                    </li>
+                                    <li>
+                                        <span class="icon-call"></span>
+                                        <a href="tel:+919691403608">+91 9691403608</a>
+                                    </li>
+                                    <li>
+                                        <span class="icon-envelope"></span>
+                                        <a href="mailto:rohituxuidesigner@gmail.com">rohituxuidesigner@gmail.com</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="thm-social-link1">
+                                <ul class="social-box list-unstyled">
+                                    <li>
+                                        <a href="https://www.linkedin.com/in/rohitsinghuxui/" target="_blank"
+                                            rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i
+                                                aria-hidden="true" class="fab fa-linkedin-in"></i></a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.behance.net/rohitsingh2624" target="_blank"
+                                            rel="noopener noreferrer" aria-label="Behance" title="Behance"><i
+                                                aria-hidden="true" class="fab fa-behance"></i></a>
+                                    </li>
+                                    <li>
+                                        <a href="https://wa.me/919691403608?text=Hi%20Rohit,%20I%20saw%20your%20portfolio"
+                                            target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                                            title="WhatsApp"><i aria-hidden="true" class="fab fa-whatsapp"></i></a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.instagram.com/iam___rohit24" target="_blank"
+                                            rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i
+                                                aria-hidden="true" class="fab fa-instagram"></i></a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.facebook.com/rohit.singh.875991" target="_blank"
+                                            rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i
+                                                aria-hidden="true" class="fab fa-facebook-f"></i></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-  </section>
-  <section class="section wrap about" id="about">
-    <div><p class="eyebrow">About me</p><h2>Designing with clarity and purpose.</h2><dl class="about-detail"><div><dt>Based in</dt><dd>Bhopal, India</dd></div><div><dt>Current role</dt><dd>Junior UI/UX Designer, DigitalYuga</dd></div><div><dt>Looking for</dt><dd>Indore WFO/hybrid or India remote</dd></div></dl></div>
-    <div><p>I'm Rohit Singh, a Junior UI/UX Designer at DigitalYuga. I work on interfaces that make everyday tasks easier, with a focus on understanding requirements before designing screens.</p><p>My work covers user flows, information architecture, wireframes, high-fidelity UI and interactive prototypes. I enjoy taking a complicated workflow and making it feel simple, consistent and easy to use.</p><a class="btn secondary" href="assets/rohit-singh-resume.pdf" download>Download resume <span class="arrow" aria-hidden="true">↓</span></a></div>
-  </section>
-  <section class="section wrap skills-section" id="skills">
-    <div class="section-head"><div><p class="eyebrow">Capabilities</p><h2>What I bring to a project.</h2></div></div>
-    <div class="skills-grid"><article class="skill"><h3>UX design</h3><ul><li>User research &amp; problem framing</li><li>User flows &amp; information architecture</li><li>Wireframing &amp; usability testing</li></ul></article><article class="skill"><h3>UI &amp; product design</h3><ul><li>Mobile, web &amp; SaaS interfaces</li><li>Design systems &amp; components</li><li>Responsive design &amp; prototyping</li></ul></article><article class="skill"><h3>Tools &amp; handoff</h3><ul><li>Figma &amp; Figma Motion</li><li>Maze &amp; Miro</li><li>Design documentation &amp; handoff</li></ul></article></div>
-  </section>
-  <section class="section wrap" id="education">
-    <div class="section-head"><div><p class="eyebrow">Background</p><h2>Experience &amp; education.</h2></div></div>
-    <div class="timeline"><div><h3>Experience</h3><article><h4>Junior UI/UX Designer · DigitalYuga</h4><time>Jul 2026 – Present</time><p>Designing digital products and websites, with additional visual design work.</p></article><article><h4>UI/UX Designer Intern · DigitalYuga</h4><time>May 2026 – Jun 2026</time><p>Worked on product interfaces, website redesigns and visual design.</p></article></div><div><h3>Education</h3><article><h4>UX/UI Diploma · Edit Institute, Pune</h4><time>Aug 2025 – Jan 2026</time><p>Practical UX/UI design through assignments, industry sessions and mentor feedback.</p></article><article><h4>BCA · Medicaps University, Indore</h4><time>2022 – 2025</time><p>Graduated with an A grade, building a foundation in technology and problem solving.</p></article></div></div>
-  </section>
-  <section class="section wrap contact" id="contact">
-    <div class="contact-shell"><div><p class="eyebrow">Contact</p><h2>Let's build something useful.</h2><p>I'm interested in junior UI/UX and product design opportunities. Let's talk about your team and the problems you're solving.</p><div class="contact-links"><a href="mailto:rohituxuidesigner@gmail.com">rohituxuidesigner@gmail.com ↗</a><a href="tel:+919691403608">+91 96914 03608</a><span>Bhopal, Madhya Pradesh, India</span></div><div class="socials"><a href="https://www.linkedin.com/in/rohitsinghuxui/">LinkedIn</a><a href="https://www.behance.net/rohitsingh2624">Behance</a><a href="https://wa.me/919691403608">WhatsApp</a><a href="https://www.instagram.com/iam___rohit24">Instagram</a></div></div>
-      <form class="form" action="https://formsubmit.co/rohituxuidesigner@gmail.com" method="post"><input type="hidden" name="_subject" value="New portfolio inquiry — Rohit Singh"><input type="hidden" name="_template" value="table"><div class="form-row"><label>Name<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Email<input type="email" name="email" autocomplete="email" required placeholder="Your email"></label></div><label>Message<textarea name="message" required placeholder="Tell me about the opportunity or project."></textarea></label><button type="submit" class="btn primary">Send message <span class="arrow" aria-hidden="true">↗</span></button></form>
+    <!-- End sidebar widget content -->
+    <div class="page-wrapper">
+        <header class="main-header">
+            <nav class="main-menu">
+                <div class="main-menu__wrapper">
+                    <div class="container">
+                        <div class="main-menu__wrapper-inner">
+                            <div class="main-header__left">
+                                <div class="main-menu__logo-style1">
+                                    <a href="#home" class="main-logo-brand">
+                                        <img alt="Rohit Logo" class="main-logo-img"
+                                            src="assets/images/logos/rohit-logo.png" decoding="async" />
+                                        <span class="main-logo-text">Rohit</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="main-header__middle">
+                                <div class="main-menu__main-menu-box">
+                                    <a class="mobile-nav__toggler" href="#"><i class="fa fa-bars"></i></a>
+                                    <ul class="main-menu__list one-page-scroll-menu">
+                                        <li class="scrollToLink"><a href="#home">Home</a></li>
+                                        <li class="scrollToLink"><a href="#about">About Us</a></li>
+                                        <li class="scrollToLink"><a href="#portfolio">Projects</a></li>
+                                        <li class="scrollToLink"><a href="#skills">Skills</a></li>
+                                        <li class="scrollToLink"><a href="#education">Education</a></li>
+                                        <li class="scrollToLink"><a href="#contact">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="main-header__right">
+                                <div class="main-menu__btn-style1">
+                                    <a class="thm-btn" href="#contact">
+                                        <span>Contact Me</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <div class="stricky-header stricked-menu main-menu">
+            <div class="sticky-header__content"></div><!-- /.sticky-header__content -->
+        </div><!-- /.stricky-header -->
+        <!-- Banner One Start -->
+        <section class="banner-one" id="home">
+            <div class="banner-one__shape"></div>
+            <div class="banner-one__bg1 banner-one__bg-pattern">
+            </div>
+            <div class="container">
+                <div class="banner-one__inner">
+                    <div class="banner-one__content wow fadeInLeft" data-wow-delay="100ms">
+                        <div class="banner-one__content-sub-title">
+                            <h4>UX/UI DESIGNER &middot; PRODUCT THINKER</h4>
+                        </div>
+                        <div class="banner-one__content-title">
+                            <h2><span>Rohit Singh</span><br />UX/UI Designer</h2>
+                        </div>
+                        <div class="banner-one__content-text">
+                            <p>I design clear, thoughtful digital experiences across SaaS platforms, websites,
+                                dashboards and mobile apps &mdash; turning business needs into usable interfaces.</p>
+                        </div>
+                        <ul class="banner-one__content-list list-unstyled">
+                            <li>
+                                <span>Email :</span>
+                                <p><a href="mailto:rohituxuidesigner@gmail.com">rohituxuidesigner@gmail.com</a></p>
+                            </li>
+                            <li>
+                                <span>LinkedIn :</span>
+                                <p><a href="https://www.linkedin.com/in/rohitsinghuxui/" rel="noopener"
+                                        target="_blank">linkedin.com/in/rohitsinghuxui</a></p>
+                            </li>
+                            <li class="last">
+                                <span>Based in :</span>
+                                <p>Bhopal, India</p>
+                            </li>
+                        </ul>
+                        <div class="banner-one__content-btn">
+                            <a class="thm-btn" href="#portfolio">
+                                <span>Explore Projects</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="banner-one__img">
+                <div class="banner-one__img-shape"></div>
+                <div class="banner-one__img-bg banner-one__bg-pattern-right">
+                </div>
+                <div class="banner-one__img-inner wow slideInRight" data-wow-delay="100ms" data-wow-duration="2500ms">
+                    <img alt="Rohit Singh - UI/UX Designer" src="assets/images/about/rohit-singh-hero.jpg" fetchpriority="high" decoding="async" />
+                </div>
+                <div class="banner-one__shape-one banner-one__shape-1"></div>
+            </div>
+            <ul class="banner-one__social list-unstyled">
+                <li>
+                    <a href="https://www.linkedin.com/in/rohitsinghuxui/" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn" title="LinkedIn Profile"><i class="fab fa-linkedin-in"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.behance.net/rohitsingh2624" target="_blank" rel="noopener noreferrer"
+                        aria-label="Behance" title="Behance Portfolio"><i class="fab fa-behance"></i></a>
+                </li>
+                <li>
+                    <a href="https://wa.me/919691403608?text=Hi%20Rohit,%20I%20saw%20your%20portfolio" target="_blank"
+                        rel="noopener noreferrer" aria-label="WhatsApp" title="Direct Message on WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/iam___rohit24" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram" title="Instagram Profile"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/rohit.singh.875991" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook" title="Facebook Profile"><i class="fab fa-facebook-f"></i></a>
+                </li>
+            </ul>
+        </section>
+        <!--Banner One End -->
+        <!-- Start Scroling Text One -->
+        <section class="scroling-text-one">
+            <div class="scroling-text-one__wrap">
+                <ul class="scroling-text-one__list list-unstyled marquee_mode">
+                    <li>
+                        <div class="scroling-text-one__inner">
+                            <img alt="Icon" src="assets/images/icons/star.png" loading="lazy" decoding="async" />
+                            <h2>UX/UI Design</h2>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="scroling-text-one__inner">
+                            <img alt="Icon" src="assets/images/icons/star.png" loading="lazy" decoding="async" />
+                            <h2>UX/UI Design Design</h2>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="scroling-text-one__inner">
+                            <img alt="Icon" src="assets/images/icons/star.png" loading="lazy" decoding="async" />
+                            <h2>Product Design</h2>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="scroling-text-one__inner">
+                            <img alt="Icon" src="assets/images/icons/star.png" loading="lazy" decoding="async" />
+                            <h2>UI Design</h2>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="scroling-text-one__inner">
+                            <img alt="Icon" src="assets/images/icons/star.png" loading="lazy" decoding="async" />
+                            <h2>Wireframing &amp; Prototyping</h2>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- End Scroling Text One -->
+        <!-- Start About One -->
+        <section class="about-one" id="about">
+            <div class="about-one__shape"></div>
+            <div class="about-one__shape2"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInLeft" data-wow-delay="100ms">
+                        <div class="about-one__img1">
+                            <div class="about-one__img1-inner">
+                                <img alt="Image" src="assets/images/about/rohit-portrait-1.jpg" loading="lazy" decoding="async" />
+                            </div>
+                            <div class="about-one__img1-content">
+                                <div class="about-one__img1-content-count">
+                                    <h2 class="odometer" data-count="8">00</h2>
+                                    <span></span>
+                                </div>
+                                <h3>Months of <br />Experience</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 wow fadeInRight" data-wow-delay="100ms">
+                        <div class="about-one__img2">
+                            <div class="about-one__img2-content">
+                                <div class="about-one__img2-content-count">
+                                    <h2 class="odometer" data-count="6">00</h2>
+                                    <span></span>
+                                </div>
+                                <h3>Projects <br />Completed</h3>
+                            </div>
+                            <div class="about-one__img2-inner">
+                                <img alt="Image" src="assets/images/about/rohit-portrait-2.jpg" loading="lazy" decoding="async" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-12">
+                        <div class="about-one__content">
+                            <div class="section-title">
+                                <div class="section-title__tagline">
+                                    <p>ABOUT ME</p>
+                                    <div class="line2"></div>
+                                </div>
+                                <h2 class="section-title__title">Designing with clarity and purpose.</h2>
+                            </div>
+                            <div class="about-one__content-title">
+                                <h5>I'm Rohit Singh, a Junior UI/UX Designer at DigitalYuga. I translate business requirements
+                                    into user flows, information architecture, wireframes, responsive interfaces and
+                                    interactive prototypes.</h5>
+                            </div>
+                            <div class="about-one__content-text">
+                                <ul>
+                                    <li><span>Name</span>: Rohit Singh</li>
+                                    <li><span>Role</span>: Junior UX/UI Designer</li>
+                                    <li><span>Experience</span>: DigitalYuga &middot; Jul 2026 - Present</li>
+                                    <li><span>Location</span>: Bhopal, India</li>
+                                    <li><span>Email</span>: rohituxuidesigner@gmail.com</li>
+                                    <li><span>Tools</span>: Figma &middot; Figma Motion &middot; Maze &middot; Miro</li>
+                                </ul>
+                            </div>
+                            <div class="about-one__content-btn">
+                                <a class="thm-btn" download="Rohit_Singh_UI_UX_Resume.pdf"
+                                    href="assets/rohit-singh-resume.pdf">
+                                    <span>Download Resume</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End About One -->
+        <!-- Start Blog One -->
+        <section class="blog-one" id="portfolio">
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="section-title__tagline">
+                        <p>SELECTED WORK</p>
+                        <div class="line2"></div>
+                    </div>
+                    <h2 class="section-title__title">Projects built around real user needs</h2>
+                </div>
+                <div class="project-stack-wrap">
+                    <!-- Project 01: WomenWay -->
+                    <div class="project-stack-card card-index-1" id="project-card-1">
+                        <div class="project-card__inner">
+                            <div class="project-card__info">
+                                <div class="project-card__header-meta">
+                                    <span class="project-card__number">01</span>
+                                    <span class="project-card__sep-line"></span>
+                                    <span class="project-card__category">Mobile App &middot; UX/UI</span>
+                                </div>
+                                <h3 class="project-card__title">
+                                    <a href="case-study-womenway.html">WomenWay</a>
+                                </h3>
+                                <p class="project-card__desc">
+                                    Designed a safety-focused ride-sharing experience covering emergency triggers, live
+                                    ride tracking, and intuitive user interaction flows.
+                                </p>
+                                <div class="project-card__btn-wrap">
+                                    <a class="project-card__action-btn" href="case-study-womenway.html">
+                                        <span>Read Full Case Study</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-card__visual">
+                                <a class="project-card__img-link" href="case-study-womenway.html">
+                                    <div class="project-card__mockup">
+                                        <img class="home-img-cover-rounded"
+                                            alt="WomenWay App Cover &mdash; 48h Design Challenge" width="480"
+                                            height="360" loading="lazy"
+                                            src="assets/images/case-studies/womenway/latest/cover.webp" decoding="async" />
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 02: EduTrack -->
+                    <div class="project-stack-card card-index-2" id="project-card-2">
+                        <div class="project-card__inner">
+                            <div class="project-card__info">
+                                <div class="project-card__header-meta">
+                                    <span class="project-card__number">02</span>
+                                    <span class="project-card__sep-line"></span>
+                                    <span class="project-card__category">Mobile &amp; Web &middot; UX/UI</span>
+                                </div>
+                                <h3 class="project-card__title">
+                                    <a href="case-study-edutrack.html">EduTrack</a>
+                                </h3>
+                                <p class="project-card__desc">
+                                    Multi-role learning platform for students, teachers and administrators, covering enrollment, learning, assessments and progress.
+                                </p>
+                                <div class="project-card__btn-wrap">
+                                    <a class="project-card__action-btn" href="case-study-edutrack.html">
+                                        <span>Read Full Case Study</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-card__visual">
+                                <a class="project-card__img-link" href="case-study-edutrack.html">
+                                    <div class="project-card__mockup">
+                                        <img class="home-img-cover-rounded"
+                                            alt="EduTrack student app screens" width="480"
+                                            height="360" loading="lazy"
+                                            src="assets/images/case-studies/edutrack/latest/cover.webp" decoding="async" />
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 03: EasyWhatsUp -->
+                    <div class="project-stack-card card-index-3" id="project-card-3">
+                        <div class="project-card__inner">
+                            <div class="project-card__info">
+                                <div class="project-card__header-meta">
+                                    <span class="project-card__number">03</span>
+                                    <span class="project-card__sep-line"></span>
+                                    <span class="project-card__category">SaaS Platform &middot; UX/UI</span>
+                                </div>
+                                <h3 class="project-card__title">
+                                    <a href="case-study-easy-whatsup.html">EasyWhatsUp</a>
+                                </h3>
+                                <p class="project-card__desc">
+                                    Designed SaaS workflows for WhatsApp communication, lead management, a shared inbox
+                                    and chatbot interactions.
+                                </p>
+                                <div class="project-card__btn-wrap">
+                                    <a class="project-card__action-btn" href="case-study-easy-whatsup.html">
+                                        <span>Read Full Case Study</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-card__visual">
+                                <a class="project-card__img-link" href="case-study-easy-whatsup.html">
+                                    <div class="project-card__mockup">
+                                        <img class="home-img-cover-rounded" alt="EasyWhatsUp SaaS Platform" width="480"
+                                            height="360" loading="lazy"
+                                            src="assets/images/case-studies/easy-whatsup/easy-whatsup-cover.jpg" decoding="async" />
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 04: Bharat Gas Website Redesign -->
+                    <div class="project-stack-card card-index-4" id="project-card-4">
+                        <div class="project-card__inner">
+                            <div class="project-card__info">
+                                <div class="project-card__header-meta">
+                                    <span class="project-card__number">04</span>
+                                    <span class="project-card__sep-line"></span>
+                                    <span class="project-card__category">Website Redesign &middot; UX/UI</span>
+                                </div>
+                                <h3 class="project-card__title">
+                                    <a href="case-study-bharat-gas.html">Bharat Gas</a>
+                                </h3>
+                                <p class="project-card__desc">
+                                    Redesigned the public LPG utility platform to improve navigation, simplify cylinder
+                                    refill booking, and optimize multi-device usability across desktop and mobile.
+                                </p>
+                                <div class="project-card__btn-wrap">
+                                    <a class="project-card__action-btn" href="case-study-bharat-gas.html">
+                                        <span>Read Full Case Study</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-card__visual">
+                                <a class="project-card__img-link" href="case-study-bharat-gas.html">
+                                    <div class="project-card__mockup">
+                                        <img class="home-img-cover-rounded" alt="Bharat Gas Website Redesign Mockup"
+                                            width="480" height="360" loading="lazy"
+                                            src="assets/images/case-studies/bharat-gas/bharat-gas-multi-device-mockup.webp" decoding="async" />
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 05: PawKart -->
+                    <div class="project-stack-card card-index-5" id="project-card-5">
+                        <div class="project-card__inner">
+                            <div class="project-card__info">
+                                <div class="project-card__header-meta">
+                                    <span class="project-card__number">05</span>
+                                    <span class="project-card__sep-line"></span>
+                                    <span class="project-card__category">Mobile App &middot; UX/UI</span>
+                                </div>
+                                <h3 class="project-card__title">
+                                    <a href="case-study-pawkart.html">PawKart</a>
+                                </h3>
+                                <p class="project-card__desc">
+                                    Designed a modern mobile e-commerce experience for pet product discovery, seamless
+                                    checkout, and pet profile management.
+                                </p>
+                                <div class="project-card__btn-wrap">
+                                    <a class="project-card__action-btn" href="case-study-pawkart.html">
+                                        <span>Read Full Case Study</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-card__visual">
+                                <a class="project-card__img-link" href="case-study-pawkart.html">
+                                    <div class="project-card__mockup">
+                                        <img class="home-img-cover-rounded" alt="PawKart UX/UI Case Study Mockup"
+                                            width="480" height="360" loading="lazy"
+                                            src="assets/images/case-studies/pawkart/pawkart-hero-cover.jpg" decoding="async" />
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 06: DigitalYuga Website Redesign -->
+                    <div class="project-stack-card card-index-6" id="project-card-6">
+                        <div class="project-card__inner">
+                            <div class="project-card__info">
+                                <div class="project-card__header-meta">
+                                    <span class="project-card__number">06</span>
+                                    <span class="project-card__sep-line"></span>
+                                    <span class="project-card__category">Website &middot; UX/UI</span>
+                                </div>
+                                <h3 class="project-card__title">
+                                    <a href="case-study-digitalyuga-website.html">DigitalYuga Website Redesign</a>
+                                </h3>
+                                <p class="project-card__desc">
+                                    Redesigned the company website with improved information hierarchy, navigation and
+                                    responsive UI.
+                                </p>
+                                <div class="project-card__btn-wrap">
+                                    <a class="project-card__action-btn" href="case-study-digitalyuga-website.html">
+                                        <span>Read Full Case Study</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-card__visual">
+                                <a class="project-card__img-link" href="case-study-digitalyuga-website.html">
+                                    <div class="project-card__mockup">
+                                        <img class="home-img-cover-rounded" alt="DigitalYuga Website Redesign Mockup"
+                                            width="480" height="360" loading="lazy"
+                                            src="assets/images/case-studies/digitalyuga/digitalyuga-hero-cover.jpg" decoding="async" />
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- In-flow runway spacer ensuring Card 06 has full sticking duration -->
+                    <div class="project-stack-runway" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+        <!-- End Blog One -->
+        <!-- Start Skills Matrix Section -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <div class="skills-section__top">
+                    <div class="section-title text-center">
+                        <div class="section-title__tagline">
+                            <div class="line1"></div>
+                            <p>CORE EXPERTISE</p>
+                            <div class="line2"></div>
+                        </div>
+                        <h2 class="section-title__title">Skills &amp; Capabilities</h2>
+                    </div>
+                </div>
+                <div class="skills-matrix-card">
+                    <!-- Row 1: UX / UI -->
+                    <div class="skills-matrix-row">
+                        <div class="skills-matrix-col-category">
+                            <div class="skills-category-badge">
+                                <span class="skills-category-dot"></span>
+                                <h3 class="skills-category-title">UX / UI</h3>
+                            </div>
+                        </div>
+                        <div class="skills-matrix-col-content">
+                            <span class="skill-tag">User Research</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">User Flows</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Information Architecture</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Wireframing</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Prototyping</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Usability Testing</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">High-Fidelity UI</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Responsive Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Interaction Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Visual Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Design Systems</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Accessibility Basics</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: PRODUCT DESIGN -->
+                    <div class="skills-matrix-row">
+                        <div class="skills-matrix-col-category">
+                            <div class="skills-category-badge">
+                                <span class="skills-category-dot"></span>
+                                <h3 class="skills-category-title">PRODUCT DESIGN</h3>
+                            </div>
+                        </div>
+                        <div class="skills-matrix-col-content">
+                            <span class="skill-tag">Landing Page Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Dashboard Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Mobile App Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">SaaS Product Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Design Handoff</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Component-Based Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">UX Problem Solving</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: TOOLS -->
+                    <div class="skills-matrix-row">
+                        <div class="skills-matrix-col-category">
+                            <div class="skills-category-badge">
+                                <span class="skills-category-dot"></span>
+                                <h3 class="skills-category-title">TOOLS</h3>
+                            </div>
+                        </div>
+                        <div class="skills-matrix-col-content">
+                            <span class="tool-tag"><i class="fab fa-figma"></i> Figma</span><span
+                                class="skill-sep">&bull;</span>
+                            <span class="tool-tag"><i class="fas fa-play"></i> Figma Motion</span><span
+                                class="skill-sep">&bull;</span>
+                            <span class="tool-tag"><i class="fas fa-cubes"></i> Maze</span><span
+                                class="skill-sep">&bull;</span>
+                            <span class="tool-tag"><i class="fas fa-project-diagram"></i> Miro</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: ADDITIONAL -->
+                    <div class="skills-matrix-row">
+                        <div class="skills-matrix-col-category">
+                            <div class="skills-category-badge">
+                                <span class="skills-category-dot"></span>
+                                <h3 class="skills-category-title">ADDITIONAL</h3>
+                            </div>
+                        </div>
+                        <div class="skills-matrix-col-content">
+                            <span class="skill-tag">UI Design Principles</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Digital Product Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">User Engagement Strategy</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">User-Centric Branding &amp; Communication</span><span
+                                class="skill-sep">&bull;</span>
+                            <span class="skill-tag">SaaS &amp; Dashboard Design</span><span
+                                class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Responsive Web Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Mobile App Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Design Systems &amp; Components</span><span
+                                class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Visual Hierarchy</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Interaction Design</span><span class="skill-sep">&bull;</span>
+                            <span class="skill-tag">Product &amp; Marketing Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Skills Matrix Section -->
+        <!-- Start Project One -->
+        <!-- End Project One -->
+        <!-- Start Resume One -->
+        <!-- Start Resume / Education Section -->
+        <section class="resume-one" id="education">
+            <span class="home-anchor-offset" id="experience"></span>
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="section-title__tagline">
+                        <div class="line1"></div>
+                        <p>Resume</p>
+                        <div class="line2"></div>
+                    </div>
+                    <h2 class="section-title__title">My Experience &amp; Education</h2>
+                </div>
+                <div class="row">
+                    <div class="col-xl-6 wow fadeInLeft" data-wow-delay="100ms">
+                        <div class="resume-one__single">
+                            <div class="resume-one__single-title">
+                                <h2>Education :-</h2>
+                            </div>
+                            <ul class="resume-one__single-list">
+                                <li class="resume-one__single-item">
+                                    <h5>UX/UI Diploma Course</h5>
+                                    <p class="one">Edit Institute, Pune &mdash; Aug 2025 - Jan 2026</p>
+                                    <p class="two">Live online classes, industry sessions, daily assignments and mentor
+                                        feedback focused on practical UX/UI design.</p>
+                                </li>
+                                <li class="resume-one__single-item">
+                                    <h5>Bachelor of Computer Applications (BCA)</h5>
+                                    <p class="one">Medicaps University, Indore &mdash; 2022 - 2025</p>
+                                    <p class="two">Graduated with an A Grade, building a foundation in technology,
+                                        digital products and problem solving.</p>
+                                </li>
+                                <li class="resume-one__single-item">
+                                    <h5>Core Design Tools</h5>
+                                    <p class="one">Figma &middot; Figma Motion &middot; Maze &middot; Miro</p>
+                                    <p class="two">Focused on interface design, prototyping, interaction, usability and
+                                        visual communication.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 wow fadeInRight" data-wow-delay="100ms">
+                        <div class="resume-one__single">
+                            <div class="resume-one__single-title">
+                                <h2>Experience :-</h2>
+                            </div>
+                            <ul class="resume-one__single-list">
+                                <li class="resume-one__single-item">
+                                    <h5>UX/UI Designer &mdash; DigitalYuga</h5>
+                                    <p class="one">July 2026 - Present</p>
+                                    <p class="two">Designing digital products and websites while also contributing to
+                                        graphic design and social media creatives.</p>
+                                </li>
+                                <li class="resume-one__single-item">
+                                    <h5>UX/UI Designer Intern &mdash; DigitalYuga</h5>
+                                    <p class="one">May 2026 - June 2026</p>
+                                    <p class="two">Worked on real product interfaces, website redesigns, visual design
+                                        and digital communication.</p>
+                                </li>
+                                <li class="resume-one__single-item">
+                                    <h5>Selected Product Work</h5>
+                                    <p class="one">Easy WhatsUp &middot; Easy Colonizer &middot; PawKart &middot;
+                                        WomenWay</p>
+                                    <p class="two">End-to-end interface work across dashboards, websites, product flows,
+                                        mobile experiences and visual systems.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Resume One -->
+        <!-- End Skills One -->
+        <!-- End Skills One -->
+        <!-- Start Brand One -->
+        <!-- End Brand One -->
+        <!-- Start Faq Two -->
+        <section class="faq-two">
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="section-title__tagline">
+                        <div class="line1"></div>
+                        <p>A FEW DETAILS</p>
+                        <div class="line2"></div>
+                    </div>
+                    <h2 class="section-title__title">Working together</h2>
+                </div>
+                <!-- Start Faq Two -->
+                <div class="faq-two__content">
+                    <div class="accrodion-grp faq-two-accrodion" data-grp-name="faq-two-accrodion-1">
+                        <div class="accrodion active">
+                            <div class="accrodion-title">
+                                <h4>What kind of design work do you do?</h4>
+                            </div>
+                            <div class="accrodion-content">
+                                <div class="inner">
+                                    <p>I work on SaaS products, websites, dashboards and mobile apps, including user
+                                        flows, wireframes, high-fidelity UI and interactive prototypes.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accrodion">
+                            <div class="accrodion-title">
+                                <h4>What tools do you use?</h4>
+                            </div>
+                            <div class="accrodion-content">
+                                <div class="inner">
+                                    <p>My core tools are Figma, Figma Motion, Maze and Miro.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accrodion">
+                            <div class="accrodion-title">
+                                <h4>How do you approach a new project?</h4>
+                            </div>
+                            <div class="accrodion-content">
+                                <div class="inner">
+                                    <p>I start by understanding the business requirements and user needs, then structure
+                                        the flow, explore layouts, build the interface and refine it through feedback.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accrodion">
+                            <div class="accrodion-title">
+                                <h4>How can we discuss a project?</h4>
+                            </div>
+                            <div class="accrodion-content">
+                                <div class="inner">
+                                    <p>Email me at <a href="mailto:rohituxuidesigner@gmail.com" style="color: inherit; text-decoration: underline;">rohituxuidesigner@gmail.com</a> or connect through LinkedIn to share your
+                                        project requirements.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Faq Two -->
+            </div>
+        </section>
+        <!-- End Faq Two -->
+        <!-- Start Contact One -->
+        <section class="contact-one" id="contact">
+            <div class="container">
+                <div class="contact-one__top">
+                    <div class="section-title">
+                        <div class="section-title__tagline">
+                            <p>CONTACT</p>
+                            <div class="line2"></div>
+                        </div>
+                        <h2 class="section-title__title">Let's Create Something Useful</h2>
+                    </div>
+                    <div class="contact-one__top-text">
+                        <p>Whether it's design, development, or advice, I'm here to help. Send me a note and
+                            let's start a conversation.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-xl-5 col-lg-6 wow fadeInLeft" data-wow-delay="100ms">
+                        <div class="contact-one__info">
+                            <ul class="contact-one__info-list list-unstyled">
+                                <li>
+                                    <div class="contact-one__info-icon">
+                                        <i class="icon-call"></i>
+                                    </div>
+                                    <div class="contact-one__info-text">
+                                        <p>Have a Project?</p>
+                                        <h3><a href="tel:+919691403608">+91 9691403608</a></h3>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="contact-one__info-icon">
+                                        <i class="icon-envelope"></i>
+                                    </div>
+                                    <div class="contact-one__info-text">
+                                        <p>Email Me</p>
+                                        <h3><a href="mailto:rohituxuidesigner@gmail.com">rohituxuidesigner@gmail.com</a>
+                                        </h3>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="contact-one__info-icon">
+                                        <i class="icon-location"></i>
+                                    </div>
+                                    <div class="contact-one__info-text">
+                                        <p>Based In</p>
+                                        <h3>Bhopal, Madhya Pradesh, India</h3>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-7 col-lg-6 wow fadeInRight" data-wow-delay="100ms">
+                        <div class="contact-one__form">
+                            <form action="https://formsubmit.co/rohituxuidesigner@gmail.com" class="contact-form-validated"
+                                id="contact-one_form" method="post" novalidate="novalidate">
+                                <input type="hidden" name="_subject"
+                                    value="New Contact Inquiry â€” Rohit Singh Portfolio" />
+                                <input type="hidden" name="_template" value="table" />
+                                <input type="hidden" name="_captcha" value="false" />
+                                <div class="row">
+                                    <div class="col-xl-6 col-lg-6 col-md-6">
+                                        <div class="contact-one__input-box">
+                                            <input name="name" placeholder="Name.." type="text" required="" />
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-6 col-lg-6 col-md-6">
+                                        <div class="contact-one__input-box">
+                                            <input name="email" placeholder="Email.." type="email" required="" />
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-6 col-lg-6 col-md-6">
+                                        <div class="contact-one__input-box">
+                                            <input name="phone" placeholder="Phone.." type="text" />
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-6 col-lg-6 col-md-6">
+                                        <div class="contact-one__input-box">
+                                            <div class="select-box">
+                                                <select class="selectmenu wide" name="service">
+                                                    <option selected="" value="General UX/UI Inquiry">Select Service
+                                                    </option>
+                                                    <option value="UX/UI Design">UX/UI Design</option>
+                                                    <option value="Visual &amp; Social Design">Visual &amp; Social
+                                                        Design</option>
+                                                    <option value="Mobile UI Design">Mobile UI Design</option>
+                                                    <option value="UI Design">UI Design</option>
+                                                    <option value="Digital Product Design">Digital Product Design
+                                                    </option>
+                                                    <option value="Visual Design">Visual Design</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-xl-12">
+                                        <div class="contact-one__input-box">
+                                            <textarea name="message" placeholder="Message.." required=""></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="contact-one__btn-box">
+                                    <button class="thm-btn" type="submit">
+                                        <span>Send Message</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                                <div class="result"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Contact One -->
+        <!-- Start Social Media One -->
+        <!-- End Social Media One -->
+        <!--Site Footer Start-->
+        <footer class="site-footer">
+            <div class="site-footer__pattren site-footer__bg-pattern"></div>
+            <div class="site-footer__shape"></div>
+            <div class="site-footer__shape-2"></div>
+            <div class="container">
+                <div class="site-footer__content text-center">
+                    <div class="site-footer__shpae-3 site-footer__shape-3"></div>
+                    <div class="site-footer__logo">
+                        <div class="site-footer__logo-shape"></div>
+                        <a href="index.html" class="main-logo-brand">
+                            <img alt="Rohit Logo" class="main-logo-img" src="assets/images/logos/rohit-logo.png" decoding="async" />
+                            <span class="main-logo-text home-text-white">Rohit</span>
+                        </a>
+                        <div class="site-footer__logo-shape"></div>
+                    </div>
+                    <div class="site-footer__contact">
+                        <ul class="list-unstyled">
+                            <li>
+                                <div class="icon">
+                                    <i class="icon-envelope"></i>
+                                </div>
+                                <div class="text">
+                                    <p>Let's connect for design opportunities.</p>
+                                    <h4>
+                                        <a class="bdr" href="mailto:rohituxuidesigner@gmail.com">
+                                            rohituxuidesigner@gmail.com
+                                        </a>
+                                    </h4>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon">
+                                    <i class="icon-call"></i>
+                                </div>
+                                <div class="text">
+                                    <p>Let's connect</p>
+                                    <h4>
+                                        <a href="tel:+919691403608">+91 9691403608</a>
+                                    </h4>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="site-footer__bottom">
+                        <div class="site-footer__copyright">
+                            <p>
+                                &copy; 2026 Portfolio of <a href="index.html">"Rohit Singh"</a> &mdash; All rights
+                                reserved.
+                            </p>
+                        </div>
+                        <div class="site-footer__menu">
+                            <ul class="list-unstyled">
+                                <li><a href="#">Terms &amp; Condition</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!--Site Footer End-->
+    </div><!-- /.page-wrapper -->
+    <div class="mobile-nav__wrapper">
+        <div class="mobile-nav__overlay mobile-nav__toggler"></div>
+        <!-- /.mobile-nav__overlay -->
+        <div class="mobile-nav__content">
+            <span class="mobile-nav__close mobile-nav__toggler"><i class="fa fa-times"></i></span>
+            <div class="logo-box">
+                <a aria-label="Rohit" href="index.html" class="main-logo-brand">
+                    <img alt="Rohit Logo" class="main-logo-img" src="assets/images/logos/rohit-logo.png" decoding="async" />
+                    <span class="main-logo-text home-text-white">Rohit</span>
+                </a>
+            </div>
+            <!-- /.logo-box -->
+            <div class="mobile-nav__container"></div>
+            <!-- /.mobile-nav__container -->
+            <ul class="mobile-nav__contact list-unstyled">
+                <li>
+                    <i class="fa fa-envelope"></i>
+                    <a href="mailto:rohituxuidesigner@gmail.com">rohituxuidesigner@gmail.com</a>
+                </li>
+                <li>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+919691403608">+91 9691403608</a>
+                </li>
+            </ul><!-- /.mobile-nav__contact -->
+            <div class="mobile-nav__top">
+                <div class="mobile-nav__social">
+                    <a class="fab fa-linkedin-in" href="https://www.linkedin.com/in/rohitsinghuxui/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"></a>
+                    <a class="fab fa-behance" href="https://www.behance.net/rohitsingh2624" target="_blank"
+                        rel="noopener noreferrer" aria-label="Behance" title="Behance"></a>
+                    <a class="fab fa-whatsapp"
+                        href="https://wa.me/919691403608?text=Hi%20Rohit,%20I%20saw%20your%20portfolio" target="_blank"
+                        rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"></a>
+                    <a class="fab fa-instagram" href="https://www.instagram.com/iam___rohit24" target="_blank"
+                        rel="noopener noreferrer" aria-label="Instagram" title="Instagram"></a>
+                    <a class="fab fa-facebook-f" href="https://www.facebook.com/rohit.singh.875991" target="_blank"
+                        rel="noopener noreferrer" aria-label="Facebook" title="Facebook"></a>
+                </div><!-- /.mobile-nav__social -->
+            </div><!-- /.mobile-nav__top -->
+        </div>
+        <!-- /.mobile-nav__content -->
     </div>
-  </section>
-</main>
-<footer class="footer"><div class="wrap"><span>© 2026 Rohit Singh</span><a href="#home">Back to top ↑</a></div></footer>
-<script>
-const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('#navigation');function closeNav(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});nav.addEventListener('click',e=>{if(e.target.closest('a'))closeNav()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){closeNav();toggle.focus()}});matchMedia('(min-width:721px)').addEventListener('change',e=>{if(e.matches)closeNav()});
-</script>
+    <!-- /.mobile-nav__wrapper --> 
+    <a class="scroll-to-target scroll-to-top" data-target="html" href="#" aria-label="Scroll to top"
+        title="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+    <script defer src="assets/js/vendor/jquery-latest.js?v=8"></script>
+    <script defer src="assets/js/vendor/bootstrap.bundle.min.js?v=8"></script>
+    <script defer src="assets/js/vendor/jquery.appear.min.js?v=8"></script>
+    <script defer src="assets/js/vendor/jquery.validate.min.js?v=8"></script>
+    <script defer src="assets/js/vendor/odometer.min.js?v=8"></script>
+    <script defer src="assets/js/vendor/wow.js?v=8"></script>
+    <script defer src="assets/js/vendor/jquery.nice-select.min.js?v=8"></script>
+    <script defer src="assets/js/vendor/marquee.min.js?v=8"></script>
+    <script defer src="assets/js/vendor/jquery-sidebar-content.js?v=8"></script>
+    <script defer src="assets/js/vendor/lenis.min.js?v=8"></script>
+    <script defer src="assets/js/pages/script.js?v=9"></script>
 </body>
+
 </html>
